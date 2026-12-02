@@ -26,13 +26,23 @@ const Blog = () => {
     },
     {
       id: 3,
-      title: "What is Linux & Ubuntu? Terminal & Commands for Windows Devs",
+      title: "From Laptop to Production Understanding Kubernetes, Kind, Minikube, EKS, and Karpenter",
       excerpt:
-        "Demystifying the Linux kernel, core shell scripting utilities, file permissions, and environment setup for developers bridging the gap between Windows and Linux cloud hosts.",
-      date: "Oct 2025",
+        "If you’ve started learning Kubernetes, you’ve probably come across names like Kind, Minikube, Kubeadm, Amazon EKS and Karpenter..",
+      date: "Nov 2026",
       readTime: "20 min read",
-      tags: ["Linux", "DevOps", "Docker", "Terminal"],
-      url: "https://medium.com/@shivasingh.1dev",
+      tags: ["Kubernetes", "DevOps", "Docker", "Eks"],
+      url: "https://medium.com/@shivasingh.1dev/from-laptop-to-production-understanding-kubernetes-kind-minikube-eks-and-karpenter-eceeb78c0880",
+    },
+    {
+      id: 4,
+      title: "From a Single Server to Millions of Users: How to Scale a System in Production",
+      excerpt:
+        "Understanding how real-world applications evolve from a single server to scalable infrastructure using Vertical Scaling, Horizontal Scaling, Load Balancers, Databases, Redis, Message Queues, CDN, Docker and Kubernetes.",
+      date: "Dec 2026",
+      readTime: "27 min read",
+      tags: ["System Design", "DevOps", "Docker", "Kubernetes"],
+      url: "https://medium.com/@shivasingh.1dev/from-a-single-server-to-millions-of-users-how-to-scale-a-system-in-production-99af50b629e2",
     },
   ];
 
