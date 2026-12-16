@@ -7,7 +7,8 @@ import {
   useTransform,
 } from "framer-motion";
 
-import backdropImage from "./assets/dark-knight-backdrop.jpg";
+// import backdropImage from "./assets/dark-knight-backdrop.jpg";
+import backdropImage2 from "./assets/batman.jpg";
 import Navigation from "./components/Navigation";
 import Hero from "./components/Hero";
 import Experience from "./components/Experience";
@@ -38,7 +39,7 @@ const ParallaxBackdrop = ({ isDark }) => {
         y: shouldReduceMotion ? 0 : y,
         scale: shouldReduceMotion ? 1 : scale,
         opacity: isDark ? 0.95 : 0.14,
-        backgroundImage: `linear-gradient(180deg, rgba(5, 7, 10, 0.04), rgba(5, 7, 10, 0.45) 58%, rgba(5, 7, 10, 0.8)), url("${backdropImage}")`,
+        backgroundImage: `linear-gradient(180deg, rgba(5, 7, 10, 0.04), rgba(5, 7, 10, 0.45) 58%, rgba(5, 7, 10, 0.8)), url("${backdropImage2}")`,
       }}
     />
   );
