@@ -1,5 +1,13 @@
 import React, { useState, useEffect } from "react";
+import {
+  motion,
+  useReducedMotion,
+  useScroll,
+  useSpring,
+  useTransform,
+} from "framer-motion";
 
+import backdropImage from "./assets/dark-knight-backdrop.jpg";
 import Navigation from "./components/Navigation";
 import Hero from "./components/Hero";
 import Experience from "./components/Experience";
@@ -10,6 +18,31 @@ import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 import ResumeModal from "./components/ResumeModal";
 import { PixelPetCursor } from "./components/PixelPetCursor";
+
+const ParallaxBackdrop = ({ isDark }) => {
+  const { scrollYProgress } = useScroll();
+  const shouldReduceMotion = useReducedMotion();
+  const smoothProgress = useSpring(scrollYProgress, {
+    stiffness: 80,
+    damping: 28,
+    restDelta: 0.001,
+  });
+  const y = useTransform(smoothProgress, [0, 1], [0, 240]);
+  const scale = useTransform(smoothProgress, [0, 1], [1.02, 1.14]);
+
+  return (
+    <motion.div
+      aria-hidden="true"
+      className="portfolio-image-backdrop"
+      style={{
+        y: shouldReduceMotion ? 0 : y,
+        scale: shouldReduceMotion ? 1 : scale,
+        opacity: isDark ? 0.95 : 0.14,
+        backgroundImage: `linear-gradient(180deg, rgba(5, 7, 10, 0.04), rgba(5, 7, 10, 0.45) 58%, rgba(5, 7, 10, 0.8)), url("${backdropImage}")`,
+      }}
+    />
+  );
+};
 
 const App = () => {
   const [isResumeOpen, setIsResumeOpen] = useState(false);
@@ -34,9 +67,13 @@ const App = () => {
   const toggleTheme = () => setIsDark((prev) => !prev);
 
   return (
-    <div className={`min-h-screen transition-colors duration-300 font-sans ${
-      isDark ? "bg-black text-zinc-100" : "bg-[#fcfcfd] text-zinc-900"
-    }`}>
+    <div
+      className={`portfolio-shell min-h-screen transition-colors duration-300 font-sans ${
+        isDark ? "text-zinc-100" : "text-zinc-900"
+      }`}
+    >
+      <ParallaxBackdrop isDark={isDark} />
+
       {/* Interactive Pixel Pet Companion / Micro Tracker */}
       <PixelPetCursor />
 

@@ -27,7 +27,7 @@ const Navigation = ({ onOpenResume, isDark, toggleTheme }) => {
     <header
       className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 ${
         scrolled
-          ? "bg-black/85 dark:bg-black/85 light:bg-white/90 backdrop-blur-md border-b border-zinc-800/80 dark:border-zinc-900 py-3.5 shadow-sm"
+        ? `${isDark ? "bg-black/75" : "bg-white/80"} backdrop-blur-xl border-b border-zinc-800/80 py-3.5 shadow-sm`
           : "bg-transparent py-5"
       }`}
     >
@@ -103,6 +103,8 @@ const Navigation = ({ onOpenResume, isDark, toggleTheme }) => {
             onClick={() => setIsOpen(!isOpen)}
             className="p-1 text-zinc-400 hover:text-white transition-colors"
             aria-label="Toggle menu"
+            aria-expanded={isOpen}
+            aria-controls="mobile-navigation"
           >
             <AnimatePresence mode="wait" initial={false}>
               {isOpen ? (
@@ -139,7 +141,10 @@ const Navigation = ({ onOpenResume, isDark, toggleTheme }) => {
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.2 }}
-            className="md:hidden border-b border-zinc-900 bg-black/95 backdrop-blur-lg px-6 overflow-hidden"
+            id="mobile-navigation"
+            className={`md:hidden border-b border-zinc-900 ${
+              isDark ? "bg-black/95" : "bg-white/95"
+            } backdrop-blur-lg px-6 overflow-hidden`}
           >
             <div className="flex flex-col gap-3 text-sm font-mono text-zinc-400 py-4">
               {navLinks.map((link, i) => (

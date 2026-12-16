@@ -74,7 +74,7 @@ const ResumeModal = ({ isOpen, onClose }) => {
                     Shiva Singh — Resume
                   </h2>
                   <span className="text-[11px] font-mono text-zinc-400 hidden sm:inline">
-                    Delhi, India · Full Stack, DevOps & AI
+                    Delhi, India · Software Developer
                   </span>
                 </div>
               </div>
@@ -162,88 +162,104 @@ const ResumeModal = ({ isOpen, onClose }) => {
                       Shiva Singh
                     </h1>
                     <p className="text-zinc-400 text-sm font-mono mt-1">
-                      Delhi – India · shivasingh.1dev@gmail.com
+                      Delhi, India · +91 9910 6738 44 · shivasingh.1dev@gmail.com
                     </p>
                     <div className="flex flex-wrap items-center justify-center sm:justify-start gap-4 mt-3 text-xs text-zinc-400 font-mono">
+                      <a
+                        href="#about"
+                        className="hover:text-white transition-colors underline underline-offset-4"
+                      >
+                        Portfolio
+                      </a>
                       <a
                         href="https://www.linkedin.com/in/shiva-singh-b2104a373/"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="hover:text-white transition-colors underline underline-offset-4"
                       >
-                        linkedin.com/in/shiva-singh
+                        LinkedIn
                       </a>
-                      <span>•</span>
                       <a
                         href="https://github.com/SHIVA-SINGHx"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="hover:text-white transition-colors underline underline-offset-4"
                       >
-                        github.com/Shiva-Singhx
+                        GitHub
                       </a>
-                      <span>•</span>
-                      <span>shiva-portfolio.com</span>
+                      <a
+                        href="https://medium.com/@shivasingh.1dev"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="hover:text-white transition-colors underline underline-offset-4"
+                      >
+                        Medium
+                      </a>
                     </div>
                   </div>
 
                   {/* Introduction */}
                   <div>
                     <h3 className="text-xs uppercase tracking-widest text-zinc-400 font-bold mb-2 pb-1 border-b border-zinc-850">
-                      Introduction
+                      Summary
                     </h3>
                     <p className="text-zinc-300 text-sm leading-relaxed">
-                      In my tech journey, I’ve embraced versatility. While I excel in various stacks like Frontend, Backend, DevOps/Cloud, and AI etc., I don’t limit myself—I adjust to each project’s needs, readily learning new skills if required whether it’s a new language, framework, or tech trend.
-                    </p>
-                    <p className="text-zinc-400 text-sm leading-relaxed mt-2">
-                      I thrive on adapting to fulfill company requirements and user satisfaction.
+                      Software Developer with a strong foundation in building full-stack applications, backend services, and scalable APIs. Proficient in JavaScript, TypeScript, Node.js, Python, and databases, with hands-on experience in designing and developing backend systems. Familiar with Docker, AWS, Linux, Kubernetes, and CI/CD for deploying and managing applications. Interested in building reliable backend architectures and scalable systems through efficient development and infrastructure practices.
                     </p>
                   </div>
 
                   {/* Skills Section */}
                   <div>
                     <h3 className="text-xs uppercase tracking-widest text-zinc-400 font-bold mb-3 pb-1 border-b border-zinc-850">
-                      Skills
+                      Technical Skills
                     </h3>
                     <div className="space-y-2.5 text-xs sm:text-sm">
                       <div className="flex flex-col sm:flex-row sm:items-start gap-1 sm:gap-3">
-                        <span className="font-semibold text-white sm:w-36 shrink-0 font-mono">
+                        <span className="font-semibold text-white sm:w-44 shrink-0 font-mono">
                           Languages:
                         </span>
                         <span className="text-zinc-300">
-                          Python, JavaScript, TypeScript, Golang, SQL
+                          JavaScript, TypeScript, Python, Go, SQL
                         </span>
                       </div>
                       <div className="flex flex-col sm:flex-row sm:items-start gap-1 sm:gap-3">
-                        <span className="font-semibold text-white sm:w-36 shrink-0 font-mono">
+                        <span className="font-semibold text-white sm:w-44 shrink-0 font-mono">
+                          Backend:
+                        </span>
+                        <span className="text-zinc-300">
+                          Node.js, Express.js, FastAPI, Django, REST APIs, JWT Authentication
+                        </span>
+                      </div>
+                      <div className="flex flex-col sm:flex-row sm:items-start gap-1 sm:gap-3">
+                        <span className="font-semibold text-white sm:w-44 shrink-0 font-mono">
                           Frontend:
                         </span>
                         <span className="text-zinc-300">
-                          React.js, Next.js, Tailwind Css, Shadcn-UI
+                          React.js, Next.js, Redux Toolkit, Tailwind CSS
                         </span>
                       </div>
                       <div className="flex flex-col sm:flex-row sm:items-start gap-1 sm:gap-3">
-                        <span className="font-semibold text-white sm:w-36 shrink-0 font-mono">
-                          Backend / Tech:
+                        <span className="font-semibold text-white sm:w-44 shrink-0 font-mono">
+                          Databases & ORM:
                         </span>
                         <span className="text-zinc-300">
-                          Node.js, Express.js, Flask, Django, FastAPI, Pydantic, NumPy, Pandas
+                          PostgreSQL, MongoDB, MySQL, Redis, Prisma, SQLAlchemy, Mongoose
                         </span>
                       </div>
                       <div className="flex flex-col sm:flex-row sm:items-start gap-1 sm:gap-3">
-                        <span className="font-semibold text-white sm:w-36 shrink-0 font-mono">
-                          DataBase / ORM:
+                        <span className="font-semibold text-white sm:w-44 shrink-0 font-mono">
+                          Cloud & Infrastructure:
                         </span>
                         <span className="text-zinc-300">
-                          SQL, Prisma, PostgreSQL, MySQL, Mongoose, MongoDB, Redis
+                          AWS EC2, Docker, Kubernetes, Linux, NGINX, Kafka, GitHub Actions, CI/CD
                         </span>
                       </div>
                       <div className="flex flex-col sm:flex-row sm:items-start gap-1 sm:gap-3">
-                        <span className="font-semibold text-white sm:w-36 shrink-0 font-mono">
-                          DevOps / Infra:
+                        <span className="font-semibold text-white sm:w-44 shrink-0 font-mono">
+                          Tools:
                         </span>
                         <span className="text-zinc-300">
-                          Git, GitHub, Linux, NGINX, Docker, AWS, EC2, Vercel, CI/CD, GitHub Actions, Automation
+                          Git, GitHub, Swagger UI, Postman
                         </span>
                       </div>
                     </div>
@@ -256,19 +272,27 @@ const ResumeModal = ({ isOpen, onClose }) => {
                     </h3>
                     <div className="p-4 rounded-xl bg-zinc-900/40 border border-zinc-800">
                       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-2">
-                        <h4 className="font-semibold text-white text-sm">
-                          Technical Writer | Medium – Remote
-                        </h4>
+                        <div>
+                          <h4 className="font-semibold text-white text-sm">
+                            Software Developer Intern
+                          </h4>
+                          <p className="text-xs text-zinc-400">
+                            DiziCode Infotech · Remote
+                          </p>
+                        </div>
                         <span className="text-xs font-mono text-zinc-400">
-                          Oct 2025 – Present
+                          Jul 2026 – Nov 2026
                         </span>
                       </div>
                       <ul className="text-xs text-zinc-300 space-y-1.5 list-disc list-inside">
                         <li>
-                          Published 5+ technical articles covering Python, backend APIs, and Linux fundamentals.
+                          Designed and developed REST API endpoints using Node.js, TypeScript, and FastAPI, implementing authentication, request validation, and CRUD operations for client projects.
                         </li>
                         <li>
-                          Created hands-on guides with code examples for FastAPI, PostgreSQL integration, and NumPy / Pandas workflows.
+                          Modeled and managed data across MongoDB, PostgreSQL, and MySQL based on application requirements and query patterns.
+                        </li>
+                        <li>
+                          Deployed applications to AWS EC2 and worked with RDS, S3, VPC networking, and security groups to configure production environments.
                         </li>
                       </ul>
                     </div>
@@ -280,14 +304,14 @@ const ResumeModal = ({ isOpen, onClose }) => {
                       Projects
                     </h3>
                     <div className="space-y-4">
-                      {/* Tech-Cart */}
+                      {/* Kubernetes GitOps deployment */}
                       <div className="p-4 rounded-xl bg-zinc-900/40 border border-zinc-800">
                         <div className="flex items-center justify-between gap-2 mb-1.5">
                           <h4 className="font-semibold text-white text-sm">
-                            Tech-Cart – Full-Stack E-commerce App
+                            Kubernetes GitOps-Based Microservices Deployment
                           </h4>
                           <a
-                            href="https://github.com/SHIVA-SINGHx/Tech-Cart"
+                            href="https://github.com/SHIVA-SINGHx/k8s-gitops-voting-app"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="text-xs font-mono text-zinc-400 hover:text-white flex items-center gap-1"
@@ -297,82 +321,82 @@ const ResumeModal = ({ isOpen, onClose }) => {
                         </div>
                         <ul className="text-xs text-zinc-300 space-y-1 list-disc list-inside mb-2.5">
                           <li>
-                            Real-time inventory sync across 500+ concurrent users with optimistic UI updates preventing overselling.
+                            Deployed a multi-service application with Python, Node.js, and .NET components on a three-node Kubernetes cluster hosted on AWS EC2 using Kind.
                           </li>
                           <li>
-                            Built robust authentication system with email verification via Nodemailer, password recovery, and role-based access for 2 user types (Customer, Admin).
+                            Implemented GitOps-based continuous delivery with Argo CD, using Git as the source of truth for Kubernetes application deployments.
                           </li>
                           <li>
-                            Containerized entire application using Docker with multi-stage builds, reducing deployment time from 15 minutes to under 3 minutes.
+                            Configured Kubernetes manifests to manage application workloads, services, Redis messaging, and PostgreSQL persistence.
                           </li>
                         </ul>
                         <p className="text-[11px] font-mono text-zinc-400">
-                          <span className="text-zinc-200">Technologies Used:</span> React.js, Redux Toolkit, Shadcn-UI, Node.js, Express.js, MongoDB, Nodemailer, JWT, Cloudinary, Docker
+                          <span className="text-zinc-200">Technologies: </span>AWS EC2, Kubernetes, Kind, Argo CD, Helm, Prometheus, Grafana
                         </p>
                       </div>
 
-                      {/* Grokers */}
+                      {/* Quickto */}
                       <div className="p-4 rounded-xl bg-zinc-900/40 border border-zinc-800">
                         <div className="flex items-center justify-between gap-2 mb-1.5">
                           <h4 className="font-semibold text-white text-sm">
-                            Grokers – Full-Stack Grocery Delivery App with Separate Admin section
+                            Quickto — Multilingual Quick-Commerce Search Platform
                           </h4>
-                          <span className="text-xs font-mono text-zinc-400">GitHub</span>
+                          <a
+                            href="https://github.com/SHIVA-SINGHx/Quickto"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="text-xs font-mono text-zinc-400 hover:text-white flex items-center gap-1"
+                          >
+                            GitHub <ExternalLink className="w-3 h-3" />
+                          </a>
                         </div>
                         <ul className="text-xs text-zinc-300 space-y-1 list-disc list-inside mb-2.5">
                           <li>
-                            Built separate customer and admin interfaces: users can browse products and place orders, admins manage the catalog.
+                            Designed a three-stage asynchronous product pipeline using Apache Kafka for ingestion, AI-based enrichment, and search indexing, with retry handling and a dead-letter queue after three failed enrichment attempts.
                           </li>
                           <li>
-                            Architected role-based system with separate customer storefront and admin control panel managing 200+ products across categories.
+                            Integrated Typesense hybrid keyword and vector search with query parsing for natural-language product discovery, brand, size, and price filters.
                           </li>
                           <li>
-                            Secure authentication using JWT tokens with role-based access controlling admin-only features.
+                            Implemented four Kafka worker roles for product ingestion, enrichment, indexing, and analytics, while using Redis for caching, rate limiting, and live dashboard metrics.
                           </li>
                         </ul>
                         <p className="text-[11px] font-mono text-zinc-400">
-                          <span className="text-zinc-200">Technologies Used:</span> React.js, Prebuilt-UI, Node.js, Express.js, MongoDB, JWT, Cloudinary
+                          <span className="text-zinc-200">Technologies: </span>Node.js, TypeScript, Fastify, MongoDB, Kafka, Redis, Typesense
                         </p>
                       </div>
 
-                      {/* Lexify AI */}
+                      {/* VaaniSetu */}
                       <div className="p-4 rounded-xl bg-zinc-900/40 border border-zinc-800">
                         <div className="flex items-center justify-between gap-2 mb-1.5">
                           <h4 className="font-semibold text-white text-sm">
-                            Lexify AI – AI-powered content generation platform
+                            VaaniSetu — Multilingual Indian Language Learning Platform
                           </h4>
-                          <span className="text-xs font-mono text-zinc-400">GitHub</span>
+                          <a
+                            href="https://github.com/SHIVA-SINGHx/vaanisetu-v2"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="text-xs font-mono text-zinc-400 hover:text-white flex items-center gap-1"
+                          >
+                            GitHub <ExternalLink className="w-3 h-3" />
+                          </a>
                         </div>
                         <ul className="text-xs text-zinc-300 space-y-1 list-disc list-inside mb-2.5">
                           <li>
-                            Generates blog posts, social media captions, product descriptions, and hashtags using Gemini AI.
+                            Built a multilingual learning platform supporting eight Indian and international languages, including Santali (Ol Chiki), Hindi, Bengali, Odia, and Tamil.
                           </li>
                           <li>
-                            User history tracking to save and manage previously generated content with search functionality.
+                            Developed six interactive game modes for vocabulary building, word puzzles, memory training, language matching, and daily quizzes.
+                          </li>
+                          <li>
+                            Implemented a hybrid translation API combining curated dictionary lookups with MyMemory API fallback, including text sanitization and translation output handling.
                           </li>
                         </ul>
                         <p className="text-[11px] font-mono text-zinc-400">
-                          <span className="text-zinc-200">Technologies Used:</span> Next.js, Shadcn-UI, Tailwind Css, Gemini Api
+                          <span className="text-zinc-200">Technologies: </span>Next.js, React, TypeScript, Tailwind CSS, REST API, Web Speech API
                         </p>
                       </div>
 
-                      {/* Blog App */}
-                      <div className="p-4 rounded-xl bg-zinc-900/40 border border-zinc-800">
-                        <div className="flex items-center justify-between gap-2 mb-1.5">
-                          <h4 className="font-semibold text-white text-sm">
-                            Blog App – Using FastAPI
-                          </h4>
-                          <span className="text-xs font-mono text-zinc-400">GitHub</span>
-                        </div>
-                        <ul className="text-xs text-zinc-300 space-y-1 list-disc list-inside mb-2.5">
-                          <li>
-                            Complete authentication system: users must login to create, edit, or delete their own blog posts.
-                          </li>
-                        </ul>
-                        <p className="text-[11px] font-mono text-zinc-400">
-                          <span className="text-zinc-200">Technologies Used:</span> FastAPI, PostgreSQL, SQLAlchemy ORM, JWT tokens, Swagger-UI
-                        </p>
-                      </div>
                     </div>
                   </div>
                 </div>
